@@ -1,0 +1,85 @@
+/* stijl.css - labo 5, citaten (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+--blauw: #1e5bd8;
+--roze: #e88bb4;
+--rood: #c51f2a;
+--oranje: #d98c1a;
+--groen: #3b7a2a;
+--salie: #8fb89a;
+--paars: #7b4fa3;
+--grijs: #6b6b6b;
+}
+
+/* === your rules === */
+.citaten
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.citaat
+{
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.5;
+    margin: 1.5rem;
+    flex: 1 1 18rem;
+    padding: .5rem;
+}
+
+cite
+{
+    font-weight: normal;
+    font-style: normal;
+}
+
+.blauw
+{
+    border-left: .5rem solid var(--blauw);
+    color: var(--blauw);
+}
+
+.roze
+{
+    border-left: .5rem solid var(--roze);
+    color: var(--roze);
+}
+
+.rood
+{
+    border-left: .5rem solid var(--rood);
+    color: var(--rood);
+}
+
+.oranje
+{
+    border-left: .5rem solid var(--oranje);
+    color: var(--oranje);
+}
+
+.groen
+{
+    border-left: .5rem solid var(--groen);
+    color: var(--groen);
+}
+
+.salie
+{
+    border-left: .5rem solid var(--salie);
+    color: var(--salie);
+}
+
+.paars
+{
+    border-left: .5rem solid var(--paars);
+    color: var(--paars);
+}
+
+.grijs
+{
+    border-left: .5rem solid var(--grijs);
+    color: var(--grijs);
+}

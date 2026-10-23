@@ -35,19 +35,21 @@ input, button, textarea, select {
 body
 {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: static;
+    height: 150vh;
 }
 
 header
 {
-    position: fixed;
+    position: sticky;
     top: 0;
+    padding: 1rem;
     width: 100%;
     background-color: white;
 }
 nav
 {
     text-align: center;
-    padding: 1rem;
 }
 
 nav a
@@ -75,8 +77,6 @@ nav a:hover,:focus
 main
 {
     background-color: lightgray;
-    margin-top: 4rem;
-    padding: 1rem;
 }
 
 

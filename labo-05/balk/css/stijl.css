@@ -1,0 +1,52 @@
+/* stijl.css - labo 5, balk (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+--papier: #f8f7f5;
+--inkt: #1a1a1a;
+--gedempt: #6b6b6b;
+--balk:#000000;
+--links: #9a9a9a;
+--footertekst: #9a9a9a;
+}
+
+/* === your rules === */
+body
+{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+header
+{
+    background-color: var(--balk);
+    align-content: space-between;
+}
+.logo
+{
+    text-decoration: none;
+    color: var(--papier);
+}
+
+nav ul
+{
+    list-style: none;
+    display: flex;
+}
+nav a
+{
+    text-decoration: none;
+    padding: 1rem;
+    color: var(--gedempt);
+}
+
+.actief
+{
+    color: var(--links);
+}
+
+main
+{
+    padding: 3rem 10rem;
+    background-color: var(--papier);
+    font-size: small;
+}
