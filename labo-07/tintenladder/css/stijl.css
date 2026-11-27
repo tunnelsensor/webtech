@@ -1,0 +1,110 @@
+/* stijl.css - labo 7, tintenladder (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+    --hue: 210;
+    --papier: hsl(40,3%,97%);
+    --inkt: hsl(var(--hue) 25% 12%);
+    --gedempt: hsl(var(var(--hue))10% 42%);
+    --fontHeading: Georgia, Serif;
+    --fontBody: Verdana, sans-serif;    
+}
+
+/* === base === */
+body
+{
+    display: grid;
+    grid-template-rows: auto 1fr;
+    min-height: 100vh;
+    font-family: var(--fontBody);
+    color: var(--inkt);
+    background-color: var(--papier);
+}
+
+header
+{
+    padding: 2rem 1rem;
+    font-family: var(--fontHeading);
+}
+
+header h1
+{
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
+
+header p
+{
+    font-style: 0.875rem;
+    color: var(--gedempt);
+}
+
+.ladder
+{
+    display: grid;
+}
+
+.trede
+{
+    display: flex;
+    align-items: center;
+    padding-left: 1rem;
+    font-weight: bold;
+}
+
+.trede:nth-child(1)
+{
+    background-color: hsl(var(--hue) 55% 95%);
+}
+
+.trede:nth-child(2)
+{
+    background-color: hsl(var(--hue) 55% 85%);
+}
+
+.trede:nth-child(3)
+{
+    background-color: hsl(var(--hue) 55% 75%);
+}
+
+.trede:nth-child(4)
+{
+    background-color: hsl(var(--hue) 55% 65%);
+}
+
+.trede:nth-child(5)
+{
+    background-color: hsl(var(--hue) 55% 55%);
+}
+
+.trede:nth-child(6)
+{
+    background-color: hsl(var(--hue) 55% 45%);
+}
+
+.trede:nth-child(7)
+{
+    background-color: hsl(var(--hue) 55% 35%);
+}
+
+.trede:nth-child(8)
+{
+    background-color: hsl(var(--hue) 55% 25%);
+}
+
+.trede:nth-child(9)
+{
+    background-color: hsl(var(--hue) 55% 15%);
+}
+
+.trede:nth-child(10)
+{
+    background-color: hsl(var(--hue) 55% 5%);
+}
+
+.trede:nth-child(n+6)
+{
+    color: var(--papier);
+}
+
+/* === the ten steps: one rule per step === */

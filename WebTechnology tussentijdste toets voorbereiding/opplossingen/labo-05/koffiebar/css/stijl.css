@@ -1,0 +1,139 @@
+/* stijl.css - labo 5, koffiebar (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+--papier :#f4efe6;
+--ink: #2b2b2b;
+--gedemt: #6b6b6b;
+--balk: #2f241d;
+--tekst: #f4efe6;
+--accent: #c8742e;
+
+}
+
+/* === your rules === */
+body
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.6;
+    display: grid;
+    grid-template-areas: 
+    "header header"
+    "aside main"
+    "footer footer";
+    background-color: var(--papier);
+}
+
+header
+{
+    grid-area: header;
+    background-color: var(--balk);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: .5rem;
+}
+
+nav ul
+{
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+header a
+{
+    text-decoration: none;
+    color: var(--tekst);
+}
+
+header a:hover,a:focus
+{
+    text-decoration: underline;
+}
+
+.logo
+{
+    color: var(--accent);
+}
+
+.actief
+{
+    color: var(--accent);
+}
+
+footer
+{
+    grid-area: footer;
+    background-color: var(--balk);
+    padding: .5rem;
+    color: var(--tekst);
+    text-align: center;
+}
+
+aside
+{
+    grid-area: aside;
+    border-right: .1rem solid var(--gedemt);
+    padding-left: 1rem;
+    padding-right: 2rem;
+    color: var(--ink);
+}
+
+main
+{
+    grid-area: main;
+}
+
+.kaarten
+{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1rem;
+    list-style: none;
+}
+
+.kaart
+{
+    background-color: white;
+    box-shadow: .1rem .1rem .1rem .1rem var(--gedemt);
+    border-radius: .3rem;
+}
+
+.kaart:not(:has(img))
+{
+    border-top: .5rem solid var(--accent);
+}
+
+.kaart .badge
+{
+    background-color: var(--accent);
+    color: var(--tekst);
+    border-radius: 1rem;
+    padding: .3rem;
+    position: relative;
+    left: 15rem;
+    top: 1rem;
+}
+
+.tekst
+{
+    color: var(--ink);
+}
+
+.prijs
+{
+    color: var(--accent);
+    font-weight: bold;
+}
+
+h1
+{
+    font-size: 2.5rem;
+}
+
+.kaart h2
+{
+    font-size: 1.5rem;
+}

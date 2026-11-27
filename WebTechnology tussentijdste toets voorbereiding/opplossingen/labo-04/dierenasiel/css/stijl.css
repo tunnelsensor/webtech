@@ -1,0 +1,120 @@
+/* stijl.css - labo 4, dierenasiel (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+--papier :#f7f4ec ;
+--inkt :#2b2b2b;
+--gedempt :#6b6b6b;
+--balkknop: #1f3a2e;
+--tekst :#f3efe6;
+--accent: #e6b53c;
+}
+
+/* === your rules === */
+header
+{
+    background-color: var(--balkknop);
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a
+{
+    color: var(--accent);
+    text-decoration: none;
+}
+
+header a:hover,a:focus
+{
+    text-decoration: underline;
+    color: var(--inkt);
+}
+
+nav li
+{
+    padding: 1rem;
+    display: inline;
+}
+
+nav a
+{
+    color: var(--tekst);
+}
+
+nav .actief
+{
+    color: var(--accent);
+}
+
+body
+{
+    background-color: var(--papier);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.6;
+}
+
+main
+{
+    max-width: 80vw;
+    margin: auto;
+}
+
+.kaarten
+{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1rem;
+    list-style: none;
+}
+
+.kaarten li
+{
+    padding: .5rem;
+}
+
+.kaarten p, h2
+{
+    margin-bottom: 1rem;
+    max-width: 80%;
+}
+
+.uitgelicht
+{
+    grid-column: 1/3;
+}
+
+.kaarten a
+{
+    background-color: var(--balkknop);
+    color: white;
+    text-decoration: none;
+    padding: .5rem;
+    border-radius: .4rem;
+}
+
+.kaart
+{
+    background-color: white;
+    border-radius: .5rem;
+    box-shadow: .2rem .2rem var(--gedempt);
+}
+
+.knop
+{
+    display: inline-block;
+}
+
+.soort
+{
+    color: var(--gedempt);
+}
+
+footer
+{
+    text-align: center;
+    background-color: var(--balkknop);
+    color: var(--tekst);
+    padding: 1rem;
+}

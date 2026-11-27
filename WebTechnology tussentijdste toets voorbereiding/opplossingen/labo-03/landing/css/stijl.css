@@ -1,0 +1,74 @@
+/* stijl.css - labo 3, landing (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+    --banner: #c8b8ff;
+    --link: #5551ff;
+    --hero: #779cee;
+}
+
+/* === your rules === */
+body
+{
+    color: black;
+}
+
+.banner
+{
+    background-color: var(--banner);
+    text-align: center;
+    padding: 1rem;
+}
+
+nav ul
+{
+    text-align: right;
+}
+
+nav li
+{
+    display: inline-block;
+}
+
+nav a
+{
+    text-decoration: none;
+    color: black;
+    padding: 1rem;
+}
+
+main
+{
+    background-color: var(--hero);
+    height: 80vh;
+}
+
+.bovenknop
+{
+    margin-bottom: 4rem;
+}
+
+.knop
+{
+    margin-top: 4rem;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: .5rem;
+    border-radius: .4rem;
+}
+
+main article
+{
+    padding: 3rem;
+    line-height: 2rem;
+    width: 50%;
+    display: inline-block;
+}
+
+img
+{
+    width: 70%;
+    height: 3rem;
+    display: inline-block;
+}

@@ -1,0 +1,286 @@
+/* drie basisstijlregels om je te helpen */
+:root {
+    font-size: 100%;
+    /* zet je dit op 62.5%, dan is elke rem 10px waard, anders 16px */
+}
+
+html {
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+
+/* gebruikte kleuren */
+
+main ul li:nth-child(1) {
+    background-color: #1ED760;
+    color: #121212;
+}
+
+main ul li:nth-child(2) {
+    background-color: #5352ED;
+    color: #FDFEFE;
+}
+
+main ul li:nth-child(3) {
+    background-color: #FF4B6E;
+    color: #121212;
+}
+
+main ul li:nth-child(4) {
+    background-color: #26D0CE;
+    color: #0C0C0C;
+}
+
+main ul li:nth-child(5) {
+    background-color: #F9ED69;
+    color: #1A1A1A;
+}
+
+main ul li:nth-child(6) {
+    background-color: #6A0572;
+    color: #FAFAFA;
+}
+
+main ul li:nth-child(7) {
+    background-color: #00A8E8;
+    color: #FFF;
+}
+
+main ul li:nth-child(8) {
+    background-color: #1E1E1E;
+    color: #B2F2BB;
+}
+
+main ul li:nth-child(9) {
+    background-color: #FF9F1C;
+    color: #0D0D0D;
+}
+
+/* de andere gebruikte kleuren zijn black, white en red (elementen van de grids binnen de figuren) */
+
+body {
+    font-size: 1.4rem;
+    font-family: lato, arial, sans-serif;
+    line-height: 2rem;
+    background-color: black;
+}
+
+/* hier komt jouw css */
+main ul {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+main li {
+    padding: 1rem;
+    text-align: center;
+    margin: .2rem;
+}
+
+li img {
+    display: none;
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: .3rem;
+}
+
+nav a:hover {
+    background-color: white;
+    color: black;
+}
+
+footer ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+footer li {
+    color: white;
+    padding: 1rem;
+    flex: 1;
+}
+
+@media (min-width:120px)
+{
+    header
+    {
+        display: flex;
+        justify-content: space-between;
+        z-index: 100;
+    }
+
+    main ul
+    {
+        grid-template-columns: repeat(3,1fr);
+        grid-template-rows: repeat(5,1fr);
+    }
+
+    main li:nth-child(1)
+    {
+        grid-column: 1/2;
+        grid-row: 1/2;
+    }
+    
+    main li:nth-child(2)
+    {
+        columns: 2/3;
+        grid-row: 1/3;
+    }
+
+    main li:nth-child(3)
+    {
+        grid-column: 3/4;
+        grid-row: 1/2;
+        
+    }
+
+    main li:nth-child(4)
+    {
+        grid-column: 1/2;
+        grid-row: 2/4;
+    }
+
+    main li:nth-child(5)
+    {
+        grid-column: 3/4;
+        grid-row: 2/4;
+    }
+
+    main li:nth-child(6)
+    {
+        grid-column: 2/3;
+        grid-row: 3/5;
+    }
+
+    main li:nth-child(7)
+    {
+        grid-column: 1/2;
+        grid-row: 4/6;
+    }
+    
+    main li:nth-child(8)
+    {
+        grid-column: 3/4;
+        grid-row: 4/6;
+    }
+
+    main li:nth-child(9)
+    {
+        grid-column: 2/3;
+        grid-row: 5/6;
+    }
+
+    main li:nth-child(5) img
+    {
+        display: block;
+        width: 10rem;
+        height: 10rem;
+        margin: auto;
+    }
+
+    main li:nth-child(4) p
+    {
+        border: 3rem solid darkred;
+        border-radius: 50%;
+        width: 2rem;
+        position: relative;
+        left: 10rem;
+        z-index: 0;
+    }
+
+    main li:nth-child(4)
+    {
+        position: relative;
+    }
+
+    main li:nth-child(4) h2
+    {
+        position: absolute;
+        bottom: 0;
+    }
+    
+    main li:nth-child(6) h2
+    {
+        position: absolute;
+    }
+
+    main li:nth-child(6)
+    {
+        position: relative;
+        display: grid;
+        grid-template-columns: 3;
+        grid-template-rows: 6;
+        gap: 1rem;
+    }
+
+    main li:nth-child(6) p
+    {
+        background-color: red;
+    }
+
+    main li:nth-child(6) h2
+    {
+        position: absolute;
+        bottom: 0rem;
+    }
+
+    main li:nth-child(6) p:nth-child(1)
+    {
+        grid-column: 1/2;
+        grid-row: 1/2;
+    }
+    
+    main li:nth-child(6) p:nth-child(2)
+    {
+        grid-column: 2/3;
+        grid-row: 2/4;
+    }
+
+    main li:nth-child(6) p:nth-child(3)
+    {
+        grid-column: 3/4;
+        grid-row: 4/7;
+    }
+
+    main li:nth-child(7)
+    {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 1rem;
+    }
+
+    main li:nth-child(7) h2
+    {
+        position: absolute;
+    }
+
+    main li:nth-child(7) p
+    {
+        background-color: red;
+    }
+}

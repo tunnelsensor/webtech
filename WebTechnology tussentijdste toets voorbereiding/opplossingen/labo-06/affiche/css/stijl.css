@@ -1,0 +1,133 @@
+/* stijl.css - labo 6, affiche (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+--blauw: #1d1d1b;
+--affiche: #2554ab;
+--tekst: #fff8ee;
+--geel: #ffc83d;
+--rood: #d6341c;
+--donker: #1d1d1b;
+
+}
+
+/* === base: narrow screens first === */
+
+/* === media queries: below the base rules === */
+body
+{
+    background-color: var(--affiche);
+    width: 28rem;
+    padding: 2rem 1rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: inline;
+    text-align: center;
+    color: var(--tekst);
+}
+
+article
+{
+    position: relative;
+    top: 15rem;
+}
+
+.sticker
+{
+    position: relative;
+    font-weight: bold;
+}
+
+.prijs
+{
+    background-color: var(--geel);
+    color: black;
+    border-radius: 3rem;
+    padding: 2rem;
+    z-index: 1;
+    top: -14rem;
+    left: 2rem;
+}
+
+.datum
+{
+    background-color: var(--tekst);
+    color: black;
+    padding: 2rem .5rem;
+    z-index: 0;
+    top: -16.7rem;
+    left: -6rem;
+}
+
+.uitverkocht
+{
+    background-color: var(--rood);
+    border-radius: 30rem;
+    padding: 2rem;
+    width: 10rem;
+    z-index: 1;
+    top: -10rem;
+    left: -5rem;
+}
+
+.logo
+{
+    background-color: var(--donker);
+    padding: 1.5rem 1.3rem;
+    z-index: 0;
+    top: -12rem;
+    left: -20rem;
+}
+
+@media (min-width:800px) {
+
+.prijs
+{
+    top: -14rem;
+    left: -5rem;
+}
+
+.datum
+{
+    top: -16.7rem;
+    left: -14rem;
+}
+
+.uitverkocht
+{
+    top: 13rem;
+    left: 13rem;
+}
+
+.logo
+{
+    top: 10rem;
+    left: -2rem;
+}   
+}
+
+@media (min-width:1000px) {
+
+.prijs
+{
+    top: -15rem;
+    left: 37rem;
+}
+
+.datum
+{
+    top: -16rem;
+    left: -22rem;
+}
+
+.uitverkocht
+{
+    top: 13rem;
+    left: 20rem;
+}
+
+.logo
+{
+    top: 14rem;
+    left: -40rem;
+}   
+}

@@ -1,0 +1,36 @@
+/* stijl.css - labo 7, kaaien (reset.css is linked before this file) */
+
+/* === fonts === */
+@font-face {
+    font-family: "Fraunces";
+    src: url(../fonts/fraunces-latin-wght-normal.woff2) format("weff2");
+}
+
+/* === tokens === */
+:root {
+--color-surface: hsl(200 30% 97%);
+--color-ink: hsl(205 40% 12%);
+--color-muted: hsl(205 12% 40%);
+--color-accent: hsl(200 70% 32%);
+--color-line: hsl(200 20% 82%);
+--color-overlay: rgb(0 0 0 / 0.55);
+--font-heading: "Fraunces", Georgia, serif;
+--font-body: Verdana, sans-serif;
+--text-s: 0.8rem;
+--text-m: 1rem;
+--text-l: 1.25rem;
+--text-xl: 1.563rem;
+--space-xs: 0.25rem;
+--space-s: 0.5rem;
+--space-m: 1rem;
+--space-l: 2rem;
+--space-xl: 4rem;
+}
+
+/* === base === */
+
+
+/* === the hero: photo as background, text on a dark panel (7.10, F7.10) === */
+
+
+/* === main, aside with a corner decoration, footer with a repeating tile === */
