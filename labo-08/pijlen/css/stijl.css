@@ -2,10 +2,49 @@
 
 /* === tokens: colours, the three shapes, one duration and one curve === */
 :root {
+    --papier: hsl(47 20% 92%);
+    --oranje: hsl(28 78% 58%);
+    --groen: hsl(113 62% 64%);
+    --blauw: hsl(190 60% 65%);
 
+    --pijl-rechts: polygon(0 0, 60% 0, 100% 50%, 60% 100%, 0 100%, 40% 50%);
+    --vierkant: polygon(0 0, 100% 0, 100% 50%, 100% 100%, 0 100%, 0 50%);
+    --pijl-links: polygon(40% 0, 100% 0, 60% 50%, 100% 100%, 40% 100%, 0 50%);
+    --duur: 6s;
+    --curve: ease-in-out;
 }
 
 /* === the grid in the middle of the window (4.7) === */
+body
+{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rooster
+{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1rem;
+}
+
+.tegel
+{
+    animation-name: vormen;
+    animation-duration: var(--duur);
+    animation-timing-function: var(--curve);
+    animation-iteration-count: infinite;
+    height: 10vh;
+    width: 10vh;
+}
+
+@keyframes vormen {
+    0%, 100% { clip-path: var(--pijl-rechts); background-color: var(--oranje);}
+    33% { clip-path: var(--vierkant); background-color: var(--groen);}
+    66% { clip-path: var(--pijl-links); background-color: var(--blauw);}
+}
 
 /* === the tiles: a shape and a colour that change together (8.4, 8.6) === */
 
