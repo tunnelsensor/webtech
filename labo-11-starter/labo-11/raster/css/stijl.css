@@ -1,0 +1,66 @@
+/* stijl.css - vergrendeld: wijzig dit bestand niet. Jouw werk komt in js/script.js. */
+
+:root {
+  --color-ink: hsl(225 30% 14%);
+  --color-surface: hsl(42 45% 96%);
+  --color-muted: hsl(225 12% 42%);
+  --color-accent: hsl(14 74% 41%);
+  --color-line: hsl(42 20% 82%);
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --duur: 250ms;
+  --curve: ease-out;
+}
+
+body {
+  font-family: Verdana, sans-serif;
+  line-height: 1.5;
+  color: var(--color-ink);
+  background-color: var(--color-surface);
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 0.2rem solid var(--color-accent);
+  outline-offset: 0.2rem;
+}
+
+.balk {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-m) var(--space-l);
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+}
+
+.opnieuw {
+  padding: var(--space-s) var(--space-m);
+  border: 2px solid var(--color-ink);
+  background-color: transparent;
+}
+
+.raster {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  gap: 2px;
+  padding: 2px;
+  background-color: var(--color-ink);
+}
+
+.raster p {
+  aspect-ratio: 1;
+}
+
+/* je script geeft elke p één van deze vier classes */
+.rood  { background-color: hsl(2 80% 50%); }
+.geel  { background-color: hsl(47 100% 55%); }
+.blauw { background-color: hsl(222 80% 40%); }
+.wit   { background-color: hsl(48 60% 96%); }

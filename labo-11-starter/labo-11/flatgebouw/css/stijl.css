@@ -1,0 +1,106 @@
+/* stijl.css - vergrendeld: wijzig dit bestand niet. Jouw werk komt in js/script.js. */
+
+:root {
+  --color-ink: hsl(225 30% 14%);
+  --color-surface: hsl(42 45% 96%);
+  --color-muted: hsl(225 12% 42%);
+  --color-accent: hsl(14 74% 41%);
+  --color-line: hsl(42 20% 82%);
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --duur: 250ms;
+  --curve: ease-out;
+}
+
+body {
+  font-family: Verdana, sans-serif;
+  line-height: 1.5;
+  color: var(--color-ink);
+  background-color: var(--color-surface);
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 0.2rem solid var(--color-accent);
+  outline-offset: 0.2rem;
+}
+
+body {
+  background-color: hsl(222 60% 14%);
+}
+
+main {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding: var(--space-l);
+}
+
+.gebouw {
+  width: 28rem;
+  padding: var(--space-l) var(--space-l) 0;
+  background-color: hsl(0 0% 62%);
+  border: 3rem solid hsl(216 62% 50%);
+  border-bottom: 0;
+}
+
+.ramen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-m);
+}
+
+.raam {
+  padding: var(--space-s);
+  border-inline: 0.4rem solid var(--color-ink);
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  color: hsl(320 80% 40%);
+  background-color: hsl(52 95% 60%);
+}
+
+/* je script zet deze class op een raam met vijf bewoners */
+.raam.vol {
+  color: hsl(52 95% 60%);
+  background-color: hsl(320 80% 40%);
+}
+
+.gelijkvloers {
+  display: flex;
+  align-items: end;
+  gap: var(--space-m);
+  margin-top: var(--space-m);
+}
+
+.deur {
+  width: 3.5rem;
+  height: 5rem;
+  padding: 0;
+  border: 0;
+  border-bottom: 0.4rem solid hsl(140 70% 60%);
+  font-size: 0.7rem;
+  color: var(--color-surface);
+  background-color: var(--color-ink);
+}
+
+.plaatje {
+  flex: 1;
+  margin-bottom: var(--space-m);
+  padding: var(--space-s);
+  font-size: 0.9rem;
+  background-color: var(--color-surface);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

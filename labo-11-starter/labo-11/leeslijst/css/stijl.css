@@ -1,0 +1,94 @@
+/* stijl.css - vergrendeld: wijzig dit bestand niet. Jouw werk komt in js/script.js. */
+
+:root {
+  --color-ink: hsl(225 30% 14%);
+  --color-surface: hsl(42 45% 96%);
+  --color-muted: hsl(225 12% 42%);
+  --color-accent: hsl(14 74% 41%);
+  --color-line: hsl(42 20% 82%);
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --duur: 250ms;
+  --curve: ease-out;
+}
+
+body {
+  font-family: Verdana, sans-serif;
+  line-height: 1.5;
+  color: var(--color-ink);
+  background-color: var(--color-surface);
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 0.2rem solid var(--color-accent);
+  outline-offset: 0.2rem;
+}
+
+main {
+  max-width: 36rem;
+  margin-inline: auto;
+  padding: var(--space-l);
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+}
+
+.uitleg {
+  margin-bottom: var(--space-l);
+  color: var(--color-muted);
+}
+
+.boeken {
+  padding-left: 0;
+  list-style: none;
+  border-top: 1px solid var(--color-line);
+}
+
+/* je script bouwt: li > button + span.paginas */
+.boeken li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-m);
+  padding: var(--space-s) 0;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.boeken button {
+  padding: var(--space-s) 0;
+  border: 0;
+  font-family: Georgia, serif;
+  font-size: 1.125rem;
+  text-align: left;
+  color: inherit;
+  background-color: transparent;
+}
+
+.paginas {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+/* een boek van meer dan 400 bladzijden */
+.boeken li.dik {
+  padding-left: var(--space-m);
+  border-left: 0.4rem solid var(--color-accent);
+}
+
+/* een boek dat gelezen is */
+.boeken li.gelezen button {
+  text-decoration: line-through;
+  color: var(--color-muted);
+}
+
+.stand {
+  margin-top: var(--space-l);
+  font-weight: bold;
+}

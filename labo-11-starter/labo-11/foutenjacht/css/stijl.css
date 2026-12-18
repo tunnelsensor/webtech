@@ -1,0 +1,52 @@
+/* stijl.css - vergrendeld: de fouten zitten in de scripts (en één keer in de HTML), niet hier. */
+
+:root {
+  --color-ink: hsl(225 30% 14%);
+  --color-surface: hsl(42 45% 96%);
+  --color-muted: hsl(225 12% 42%);
+  --color-accent: hsl(14 74% 41%);
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+}
+
+body {
+  max-width: 36rem;
+  margin-inline: auto;
+  padding: var(--space-l);
+  font-family: Verdana, sans-serif;
+  line-height: 1.5;
+  color: var(--color-ink);
+  background-color: var(--color-surface);
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  margin-bottom: var(--space-m);
+}
+
+p,
+ul {
+  margin-bottom: var(--space-m);
+}
+
+button {
+  padding: var(--space-s) var(--space-m);
+  border: 2px solid var(--color-ink);
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.verwacht {
+  color: var(--color-muted);
+}
+
+.resultaat,
+.teller,
+.koffie,
+.keuze,
+.stand {
+  font-weight: bold;
+  color: var(--color-accent);
+}

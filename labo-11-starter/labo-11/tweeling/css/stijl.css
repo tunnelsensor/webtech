@@ -1,0 +1,83 @@
+/* stijl.css - vergrendeld: wijzig dit bestand niet. Jouw werk komt in js/script.js. */
+
+:root {
+  --color-ink: hsl(225 30% 14%);
+  --color-surface: hsl(42 45% 96%);
+  --color-muted: hsl(225 12% 42%);
+  --color-accent: hsl(14 74% 41%);
+  --color-line: hsl(42 20% 82%);
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --duur: 250ms;
+  --curve: ease-out;
+}
+
+body {
+  font-family: Verdana, sans-serif;
+  line-height: 1.5;
+  color: var(--color-ink);
+  background-color: var(--color-surface);
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 0.2rem solid var(--color-accent);
+  outline-offset: 0.2rem;
+}
+
+main {
+  max-width: 34rem;
+  margin-inline: auto;
+  padding: var(--space-l);
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  margin-bottom: var(--space-m);
+}
+
+.vakken {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-m);
+}
+
+.vak {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  font-size: 5rem;
+  color: white;
+  background-color: var(--color-muted);
+}
+
+/* je script schrijft data-kleur op elk vak; de CSS leest het */
+.vak[data-kleur="paars"] { background-color: hsl(290 100% 23%); }
+.vak[data-kleur="rood"]  { background-color: hsl(0 75% 45%); }
+.vak[data-kleur="blauw"] { background-color: hsl(240 100% 44%); }
+.vak[data-kleur="groen"] { background-color: hsl(110 55% 32%); }
+.vak[data-kleur="bruin"] { background-color: hsl(25 60% 30%); }
+
+.melding {
+  min-height: 2rem;
+  margin-top: var(--space-m);
+  font-weight: bold;
+  color: var(--color-accent);
+}
+
+.knoppen {
+  display: flex;
+  gap: var(--space-m);
+  margin-top: var(--space-m);
+}
+
+.knoppen button {
+  padding: var(--space-s) var(--space-l);
+  border: 2px solid var(--color-ink);
+  background-color: transparent;
+}
