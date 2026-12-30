@@ -1,0 +1,33 @@
+html {box-sizing: border-box}
+*, *:before, *:after {box-sizing: inherit}
+
+div.hamburger {
+    display: block;
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+}
+
+div.hamburger .line {
+    width: 20px;
+    height: 2px;
+    background-color: #fff;
+    margin: 5px;
+}
+
+/* gebruikte kleuren */
+:root {
+    --rood: rgb(255,75,50);
+    --blauw: rgb(2,117,255);
+    --groen: rgb(69,190,115);
+    --paars: rgb(255,116,249);
+    --geel: rgb(240,255,67);
+    --zwart: #000;
+    --wit: #fff;
+}
+/* einde gebruikte kleuren */
+
+body {
+    font-family: Arial, Helvetica, sans-serif; font-weight: 400; 
+    font-size: 1.2rem; }
+
